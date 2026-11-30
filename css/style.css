@@ -498,3 +498,13 @@ font-family: 'Space Grotesk', sans-serif;
   color: var(--color-text-primary);
   transform: translateY(-5px);
 }
+
+
+.repositorio-text{
+  margin-left: 18rem; 
+  margin-bottom: 1rem;
+}
+.doors-imgs{
+  align-items: center;
+  display: flex;
+}
