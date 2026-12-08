@@ -1,0 +1,88 @@
+/* ==========================================================================
+   ERA 1: SUPER MARIO BROS. (1985)
+   ========================================================================== */
+
+:root {
+  /* Cores do Mundo 1-1 */
+  --color-bg-primary: #5c94fc;      /* Azul céu */
+  --color-bg-secondary: #000000;    /* Preto caixa de diálogo NES */
+  --color-bg-surface: #c84c0c;      /* Laranja bloco de tijolo */
+  --color-bg-glass: rgba(0, 0, 0, 0.85);
+
+  /* Destaques (Moeda e Bloco ?) */
+  --color-accent: #fbd000;
+  --color-accent-hover: #fff066;
+  --color-accent-dim: rgba(251, 208, 0, 0.2);
+  --color-accent-border: #000000;
+
+  /* Textos */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #f8f8f8;
+  --color-text-muted: #fbd000;
+  --color-text-inverse: #000000;
+
+  /* Bordas quadradas 8-bit (zera o arredondamento do style.css) */
+  --color-border: #000000;
+  --color-border-strong: #ffffff;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 0px;
+
+  /* Sombra dura sem desfoque */
+  --shadow-card: 6px 6px 0px #000000;
+}
+
+/* Fonte pixelada nos títulos, botões, logo e badge */
+.info-title,
+.brand-logo,
+.badge,
+.btn {
+  font-family: 'Press Start 2P', monospace;
+}
+
+/* Ajuste de tamanho e sombra preta no título principal */
+.info-title {
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  line-height: 1.45;
+  text-shadow: 4px 4px 0px #000000;
+}
+
+/* Sombra leve nos textos brancos para destacar melhor no céu azul */
+.info-subtitle,
+.info-text {
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.55);
+}
+
+/* Chão de tijolos do Mundo 1-1 na base da seção principal */
+.info {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('/assets/background-mario.webp');
+  border-bottom: 18px solid #c84c0c;
+  box-shadow: inset 0 -4px 0 #000000;
+}
+
+/* Efeito de clique estilo arcade nos botões */
+.btn {
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0px #000000;
+  font-size: 0.75rem;
+}
+
+.btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000000;
+}
+
+/* Caixa de código estilo tela preta de status do NES */
+.code-card {
+  border: 4px solid #ffffff;
+  outline: 4px solid #000000;
+}
+
+/* Rodapé estilo fase subterrânea (World 1-2 Underground) */
+.rodape-site {
+  background-color: #000000;
+  border-top: 6px solid #0058f8;
+  margin-top: 0;
+}

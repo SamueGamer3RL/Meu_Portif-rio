@@ -1,0 +1,43 @@
+/* ==========================================================================
+   ERA 2: SONIC THE HEDGEHOG (1991 - SEGA MEGA DRIVE 16-BIT)
+   ========================================================================== */
+
+:root {
+  /* Paleta Green Hill Zone */
+  --color-bg-primary: #0044cc;      /* Azul cobalto vibrante */
+  --color-bg-secondary: #001f66;    /* Azul escuro */
+  --color-bg-surface: #0b2447;      /* Fundo dos monitores */
+  --color-bg-glass: rgba(0, 20, 70, 0.9);
+
+  /* Destaques (Anel Dourado e Vermelho Sonic) */
+  --color-accent: #ffcc00;          /* Ouro dos Rings */
+  --color-accent-hover: #ffe666;
+  --color-accent-dim: rgba(255, 204, 0, 0.18);
+  --color-accent-border: #e60012;   /* Vermelho tênis do Sonic */
+
+  /* Textos */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #dbeafe;
+  --color-text-muted: #ffcc00;
+  --color-text-inverse: #000000;
+
+  /* Bordas 16-bit */
+  --color-border: #000000;
+  --color-border-strong: #ffcc00;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 6px;
+  --radius-full: 4px;
+}
+
+.sonic-stage {
+  padding-block: 3rem 5rem;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('/assets/background-sonic.webp');
+}
+
+/* Rodapé estilo Chemical Plant / Star Light Zone */
+.rodape-site {
+  background-color: #000b29;
+  border-top: 6px solid #ffcc00;
+  margin-top: 0;
+}
