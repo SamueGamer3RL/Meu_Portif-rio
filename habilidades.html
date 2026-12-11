@@ -16,21 +16,17 @@
   <!-- Folha de Estilo -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/zelda.css">
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-
 </head>
 
  <body>
 
     <!-- Navegação -->
 
-    <a href="sobre.html" class="skip-link">Pular para habilidades</a>
+    <a href="habilidades.html" class="skip-link">Pular para habilidades</a>
 
     <header id="topo" class="site-header" data-site-header>
     <div class="container header-inner">
-      <a href="#home" class="brand-logo" aria-label="Samuel Inácio - Habilidades">
+      <a href="habilidades.html" class="brand-logo" aria-label="Samuel Inácio - Habilidades">
         <span class="brand-mark" aria-hidden="true">🤡</span>
         <span class="brand-text">Samuel Silveira<span class="brand-accent">.dev</span></span>
       </a>
@@ -85,67 +81,84 @@
 
     <!-- área principal -->
 
-    <section class="cards-habilidade">
+   <main id="habilidades-conteudo" class="container-zeldinha">
+    <div class="container">
 
-        <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/manutenção-computadores.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Manutenção de Computadores</h5>
-    <p class="card-text fg-2">Manutenção de Computadores foi a matéria inicial pela qual me aprofundei, tendo em base o conhecimento básico de software e hardware.</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+     <div class="container-iventario">
+      <section class="iventario-items" aria-label="Destaques sobre mim">
 
-  <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/programação-c.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Programação C</h5>
-    <p class="card-text fg-2">Meu primeiro contato com a programação, iniciando pela mais basica que é a C, e chegando até C++ e Java/Java Script.</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/redes.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Redes</span>
+            <p>>Uma das áreas que tive mais dificuldade em me aprofundar, pela questão de IP, Switchs, cabos de Rede, melhor forma de fazer a segurança de tanto uma rede privada, quanto pública etc...</p>
+          </div>
+        </article>
 
-<div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/projetointegrador.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Projetos Integradores</h5>
-    <p class="card-text fg-2">Projetos Integradores, me fizeram ter a percepção de como as coisas funcionaram em mercado de trabalho, além de me ajudar a melhorar minha apresentação em público.</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/bancodedados.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Banco de Dados</span>
+            <p>MAqui aprendi do zero a como criar um banco de dados, saber me localizar, e alterar dados e vinculalos, de forma devida.</p>
+          </div>
+        </article>
 
-    </section>
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/tabelinhaverdade.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Desenvolver Algoritmo</span>
+            <p>Desenvolver algoritmos foi uma parte pela qual, eu tive certa facilidade, em relação a desenvolver a tabela verdade, de uma proposição, conjunção, etc...</p>
+         </div>
+        </article>
 
-    <section class="cards-habilidade">
+         </section>
 
-        <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/redes.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Redes</h5>
-    <p class="card-text fg-2">Uma das áreas que tive mais dificuldade em me aprofundar, pela questão de IP, Switchs, cabos de Rede, melhor forma de fazer a segurança de tanto uma rede privada, quanto pública etc....</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+   <!----------------------------------------------------------------->
 
-  <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/bancodedados.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Banco de Dados</h5>
-    <p class="card-text fg-2">Aqui aprendi do zero a como criar um banco de dados, saber me localizar, e alterar dados e vinculalos, de forma devida.</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+      <section class="iventario-items" aria-label="Destaques sobre mim">
 
-<div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <img src="assets/tabelinhaverdade.webp" class="card-img" alt="...">
-    <h5 class="mt-2 mb-0">Desenvolver Algoritmos</h5>
-    <p class="card-text fg-2">Desenvolver algoritmos foi uma parte pela qual, eu tive certa facilidade, em relação a desenvolver a tabela verdade, de uma proposição, conjunção, etc...</p>
-    <small class="fg-3">Last updated 3 mins ago</small>
-  </div>
-</div>
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/manutenção-computadores.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Manutenção de Computadores</span>
+            <p>Manutenção de Computadores foi a matéria inicial pela qual me aprofundei, tendo em base o conhecimento básico de software e hardware.</p>
+        </article>
 
-    </section>
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/programação-c.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Programação C</span>
+            <p>Manutenção de Computadores foi a matéria inicial pela qual me aprofundei, tendo em base o conhecimento básico de software e hardware.</p>
+          </div>
+        </article>
+
+      <article class="iventario-card">
+          <div class="iventario-screen">
+            <img src="assets/projetointegrador.webp" alt="Patos de Minas">
+          </div>
+          <div class="iventario-info">
+            <span class="iventario-tag">Projetos Integradores</span>
+            <p>Projetos Integradores, me fizeram ter a percepção de como as coisas funcionaram em mercado de trabalho, além de me ajudar a melhorar minha apresentação em público.</p>
+         </div>
+        </article>
+
+         </section>
+        
+        </div>
+      </div>
+    </main>
+
+     
 
     <script src="scripts/script.js" defer></script>
  </body>

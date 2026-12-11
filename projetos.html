@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Samuel Silveira - Desenvolvedor</title>
+  <title>Samuel Silveira - Projetos</title>
 
   <!-- Logo Site -->
   <link rel="icon" href="assets/Windows.logo.webp">
@@ -76,7 +76,9 @@
     </div>
   </header>
 
-
+  <!------------------------------------------------------->
+ <main>
+  
   <section class="repositorio-github">
     <div class="repositorio-text">
     <p>Doors Information - Repositório no GitHub</p>
@@ -90,7 +92,38 @@
      </div>
   </section>
 
-   <script src="scripts/script.js" defer></script>
+  <!-------------------------------------------------------------->
+
+  <section id="github" class="github-section">
+        <h2>Projetos & GitHub em Tempo Real</h2>
+        <p>Meu perfil conectado diretamente à API do GitHub (ou pesquise outro usuário):</p>
+
+        <div class="github-busca">
+            <input type="text" id="inputUsuarioGithub" placeholder="Pesquisar outro usuário do GitHub...">
+            <button type="button" id="btnBuscarGithub">Carregar Perfil</button>
+        </div>
+
+        <p id="statusGithub"></p>
+
+        <!-- Cartão de Perfil -->
+        <div id="perfilGithub" class="github-card" style="display: none;">
+            <img id="avatarGithub" src="" alt="Foto de perfil do GitHub">
+            <div class="github-info">
+                <h3 id="nomeGithub"></h3>
+                <p id="bioGithub"></p>
+                <span id="reposCountGithub" class="badge"></span>
+                <br>
+                <a id="linkPerfilGithub" href="#" target="_blank">Visitar Perfil Completo →</a>
+            </div>
+        </div>
+
+        <!-- Grade onde os repositórios são gerados automaticamente -->
+        <div id="listaReposGithub" class="repos-grid"></div>
+    </section>
+
+  </main>
+
+   <script src="scripts/minecraft.js" defer></script>
 </body>
 
 <!-- Rodápe -->

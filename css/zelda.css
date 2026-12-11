@@ -1,0 +1,128 @@
+/* ==========================================================================
+   ERA 3: ZELDA OCARINA OF TIME — TELA DE EQUIPMENTO
+   ========================================================================== */
+
+:root {
+  /* Fundos (Inspirados na moldura verde-oliva e visor escuro do menu N64) */
+  --color-bg-primary: #1a2416;        /* Fundo geral verde bem escuro */
+  --color-bg-secondary: #11180e;      /* Fundo de contraste e rodapé */
+  --color-bg-frame: #364f27;          /* Verde-oliva da moldura do inventário */
+  --color-bg-surface: #1c1e1b;        /* Fundo escuro dos cards/slots */
+  --color-bg-glass: rgba(26, 36, 22, 0.92);
+
+  /* Destaques (Triforce, Botões N64 e Seleção) */
+  --color-accent: #facc15;            /* Dourado Triforce / Botões C */
+  --color-accent-hover: #fde047;      /* Dourado claro no hover */
+  --color-accent-dim: rgba(250, 204, 21, 0.15);
+  --color-zelda-green: #4d7c0f;       /* Verde Kokiri (faixas e detalhes) */
+  --color-zelda-blue: #1e3a8a;        /* Azul Botão A / Aba inferior */
+
+  /* Textos */
+  --color-text-primary: #f8fafc;      /* Branco gelo para boa leitura */
+  --color-text-secondary: #d1d5db;    /* Cinza claro para descrições */
+  --color-text-muted: #facc15;        /* Dourado para tags e subtítulos */
+  --color-text-inverse: #11180e;      /* Texto escuro para botões amarelos */
+
+  /* Bordas e Cantos Estilo Menu N64 */
+  --color-border: #3f4d38;            /* Borda padrão do slot */
+  --color-border-equipped: #e5e7eb;   /* Borda branca de item equipado */
+  --color-border-dark: #111111;       /* Contorno preto estilo pixel/retro */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 999px;
+
+  /* Tipografia */
+  --font-retro: 'Press Start 2P', monospace;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+.container-zeldinha{
+    padding-block: 3rem 5rem;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('/assets/background-majoras.webp');
+    background-size: cover
+}
+
+
+.container-iventario{
+
+}
+
+
+.iventario-items{
+   display: grid; /* avançado */
+   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); /* avançado */
+   gap: 2rem;
+   margin-bottom: 3rem;
+}
+
+
+.iventario-card{
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-zelda-green);
+  border: 4px solid var(--color-border);
+  padding: 1rem;
+  box-shadow: 6px 6px 0px var(--color-border-dark);
+  transition: transform 0.2s ease; /*  permite modificar visualmente a aparência e a posição de um elemento HTML (como girar, aumentar, inclinar ou mover) */
+}
+
+.iventario-card:hover{
+    transform: translateY(-6px); /* recomendado pesquisar um que se adapte */
+    border: var(--color-bg-primary);
+}
+
+
+.iventario-screen{
+   background-color: var(--color-border);
+  border: 3px solid #1a202c;
+  height: 190px; /* ótimo para limitar tamanho vertical do card */
+}
+
+.iventario-screen img{
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden; /* serve para cortar e esconder qualquer conteúdo que ultrapasse os limites de um elemento, sem exibir barras de rolagem para o usuário */
+  margin-bottom: 1rem;
+}
+
+
+.iventario-info{
+  background-color: var(--color-zelda-blue);
+  border: 3px solid var(--color-bg-primary);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1; /*  faz um item dentro de um contêiner flexível (display: flex) crescer e encolher para ocupar o espaço disponível de forma proporcional. */
+}
+
+
+.iventario-tag{
+  font-size: 0.80rem;
+  font-family: 'Press Start 2P', monospace;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.iventario-tag h2{
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+.iventario-tag p{
+  font-size: 0.92rem;
+  margin-bottom: 1.25rem;
+  color: var(--color-text-secondary);
+  flex: 1;
+}
+
+.rodape-site {
+  background-color: var(--color-border-dark);
+  border-top: 6px solid var(--color-bg-frame);
+  margin-top: 0;
+}
