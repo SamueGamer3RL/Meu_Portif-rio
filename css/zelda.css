@@ -46,7 +46,15 @@
 
 
 .container-iventario{
-
+  background-color: rgba(15, 18, 14, 0.88);
+  border: 14px ridge #7c8062;
+  box-shadow:
+    0 0 0 3px #1c1e16,                      /* Contorno escuro externo */
+    inset 0 0 0 3px #2a2d21,                /* Contorno interno da moldura */
+    inset 0 6px 14px rgba(0, 0, 0, 0.85),   /* Sombra interna de profundidade */
+    0 12px 28px rgba(0, 0, 0, 0.75);        /* Sombra projetada na página */
+  padding: 2rem;
+  border-radius: 4px;
 }
 
 
@@ -69,15 +77,14 @@
 }
 
 .iventario-card:hover{
-    transform: translateY(-6px); /* recomendado pesquisar um que se adapte */
-    border: var(--color-bg-primary);
+    transform: translateY(-4px); /* recomendado pesquisar um que se adapte */
 }
 
 
 .iventario-screen{
    background-color: var(--color-border);
   border: 3px solid #1a202c;
-  height: 190px; /* ótimo para limitar tamanho vertical do card */
+  height: 250px; /* ótimo para limitar tamanho vertical do card */
 }
 
 .iventario-screen img{
@@ -90,7 +97,7 @@
 
 
 .iventario-info{
-  background-color: var(--color-zelda-blue);
+  background-color: var(--color-border);
   border: 3px solid var(--color-bg-primary);
   padding: 1.25rem;
   display: flex;
